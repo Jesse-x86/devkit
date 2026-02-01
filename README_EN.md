@@ -20,13 +20,13 @@ DevKit is an extremely simple repository of code snippets. It contains boilerpla
 
 ### Contents
 
-*(Note: This list will be continuously updated along as my development going)*
+* **config**: Convenient code for configuration files
 
-* **Utils:** Encapsulation of commonly used utility functions.
+* **data_structures**: Some reusable data structures
 
-* **Snippets:** Frequently used code blocks for specific frameworks or languages.
+* **file_operations**: Some functions for file operations
 
-* **Configs:** Initial setup files that I don't like to reconfigure every time.
+* **utils**: Content I'm unsure how to categorize
 
 ### How to Use:
 
